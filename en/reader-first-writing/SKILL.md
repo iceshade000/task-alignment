@@ -31,6 +31,16 @@ Arrange information by what readers need to understand first, rather than by the
 
 When a relationship is unclear, investigate it or state what remains unknown. Do not use transitions such as “next,” “therefore,” or “in addition” to conceal missing reasoning. Use a branching diagram or relationship table when multiple paths are difficult to explain in prose; do not force visuals into simple content.
 
+## Frame key questions as testable changes
+
+When distilling key questions, objectives, and contributions in research proposals, product proposals, or argument diagrams, first identify the concrete gap between the current situation and the desired outcome, then condense the wording. Organize existing evidence and agreed positioning here; do not manufacture a gap in the field through wording or choose a new topic for the user.
+
+- **Distinguish tasks, problems, and methods.** A task states what must be accomplished, a problem identifies the shortcoming or performance to improve, and a method explains how. Turning a feature description into a question may still merely restate the task; check whether readers can identify the specific improvement sought.
+- **Unpack the meaning before distilling one sentence.** Internally clarify which aspect of which subject should improve, the current concrete difficulty, the expected change, and conditions affecting judgment. Words such as “autonomous,” “effective,” and “reliable” must correspond to observable behavior or results. Keep necessary conditions in the explanation immediately following rather than packing every detail into the heading.
+- **Highlight the change the audience cares about.** State the performance to improve directly in the problem statement, and describe the method separately. Concrete difficulties explain why improvement is hard; expected outputs explain what success provides. Do not repeatedly reword the same content across several columns.
+- **Use evaluation to check whether the problem is clear.** Internally try to specify what is observed, under which conditions, and on what basis success or improvement is judged. If the description only lists features, operations, or internal self-assessments, return to actual outputs and externally observable performance to clarify the problem. Testability does not require everything to be quantified or metrics to appear in headings. Prefer existing credible criteria; do not invent scores or expand evaluation merely to polish wording.
+- **Give each main line of work a clear outcome.** Distinguish the performance each line seeks to improve and the basis for judging it, and explain how shared methods support different outcomes. Judge correct completion of an operation separately from any further benefit it produces; do not use one vague notion of “success” to cover different objectives.
+
 ## Make each paragraph explain one important point
 
 - For explanatory and argumentative paragraphs, identify the fact, judgment, or requirement most worth the reader knowing, state it early in familiar language, then explain reasons, concrete actions, consequences, and evidence. If the opening merely announces the topic, describes the span of the research, or repeats that further analysis is needed, check whether it can state the paragraph's substance directly. Supply necessary premises first; do not mechanically require every paragraph to begin with a conclusion.
@@ -79,7 +89,7 @@ Before writing, distinguish source facts, source opinions, the author's inferenc
 
 Quickly check short answers before delivery; walk through long content section by section. Review using only knowledge already provided earlier in the text:
 
-1. **Question alignment:** What does this passage answer? Why does the reader need it now? If there is no answer, remove or relocate it.
+1. **Question alignment:** What does this passage answer? Why does the reader need it now? If there is no answer, remove or relocate it. When distilling key questions, also check whether the specific improvement and how to judge it are clear; reframe statements that merely describe features.
 2. **Sufficient premises:** Is the text hard to understand because necessary premises are missing or because irrelevant details were introduced? Add the minimum explanation for necessary content and remove irrelevant content, rather than expanding the text whenever confusion arises.
 3. **Accurate relationships:** Have parallel items been presented as sequential, choices as mandatory, correlation as causation, or permission as an achieved result? Correct the relationships and transitions.
 4. **Promises fulfilled:** If the heading promises instructions, can readers actually perform the operation? If it promises a comparison, are comparable dimensions provided? When information is insufficient, narrow the heading's promise and state what is missing.

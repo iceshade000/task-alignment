@@ -55,6 +55,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-11-24 · Updated reader-first-writing
+
+Added guidance on framing key questions as testable changes: distinguish tasks, problems, and methods; specify the performance to improve and criteria for judging it; clarify outcomes for each main line of work. Updated the delivery review check and both language editions.
+
 ### 2026-11-20 · Updated reader-first-writing and innovation-discovery
 
 - reader-first-writing: State the audience's most important benefit directly in the summary, organize supporting material around reader questions, and retain necessary conditions and evidence.
