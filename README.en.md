@@ -55,6 +55,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-11-26 · Updated reader-first-writing: answer with established judgments
+
+Present established judgments and approaches directly while preserving genuine unknowns and untested effects. Check generic wording for missing specifics, restore concrete content and relationships, and revise recurring problems at paragraph level. Updated both language editions.
+
 ### 2026-11-26 · Updated reader-first-writing: make overcompressed wording concrete
 
 Added guidance for abstract phrases, internal shorthand, and awkward combinations: restore omitted actions, objects, and necessary conditions; clarify before shortening; and preserve the original meaning. Updated first-mention terminology guidance and delivery checks in both language editions.
