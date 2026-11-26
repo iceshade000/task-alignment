@@ -55,6 +55,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-11-26 · Updated reader-first-writing
+
+Added guidance on matching headings to genre: use informative topic or conclusion headings in formal documents, avoid spoken transitions and vague noun clusters, adapt to tutorials and Q&A, and check the full heading hierarchy against the text. Updated both language editions and delivery checks.
+
 ### 2026-11-24 · Updated reader-first-writing
 
 Added guidance on framing key questions as testable changes: distinguish tasks, problems, and methods; specify the performance to improve and criteria for judging it; clarify outcomes for each main line of work. Updated the delivery review check and both language editions.
