@@ -55,6 +55,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-11-27 · Updated task-alignment
+
+Added guidance for preserving and restructuring existing plans: extract confirmed functions and relationships, map them to responsibilities in the new structure, and check both directions before delivery to retain key behaviors, dependencies, and feedback. Preserve existing authorization without item-by-item approvals. Updated both editions, descriptions, and invocation prompts.
+
 ### 2026-11-26 · Updated reader-first-writing: answer with established judgments
 
 Present established judgments and approaches directly while preserving genuine unknowns and untested effects. Check generic wording for missing specifics, restore concrete content and relationships, and revise recurring problems at paragraph level. Updated both language editions.

@@ -1,9 +1,9 @@
 ---
 name: task-alignment
-description: Clarify consequential ambiguities and align expected outcomes before substantial work on complex or drifting tasks. For new complex projects, obtain separate confirmation of task understanding, the overall plan and final outcomes, then the next-step plan and stage outcomes before execution. Continue within approved stages with selective verification and understandable deliverables. Do not add planning gates to straightforward questions or already-approved edits.
+description: Align complex tasks and expected outcomes, preserve confirmed requirements when restructuring existing plans or designs, and execute approved stages with proportionate checks. For new complex projects, separately confirm task understanding, the overall plan and final outcomes, then the next-stage plan and outcomes. Continue existing authorized work without repeating approvals; do not add planning gates to straightforward questions or already-approved edits.
 ---
 
-# Task Alignment and Staged Planning
+# Task Alignment, Plan Continuity, and Staged Execution
 
 Confirm direction before substantial work, continue within the approved scope, and control verification effort and reading burden. This skill applies across domains; it does not replace domain-specific methods. When the user names it, read and follow it rather than merely reporting that it is installed. Do not create approval documents or request confirmation for every operation just to apply this skill.
 
@@ -32,7 +32,19 @@ Honor explicit requests to combine or skip a confirmation point, and reuse appli
 
 Confirm these two plans separately in the sequence above. Both must specify expected outcomes, not merely actions; no mandatory form is needed. If depth or batch-processing rules are unsettled, make a representative sample the deliverable of an approved stage. Use one sample review to confirm content, structure, and understandability before scaling up. Sample review does not replace startup confirmations. Reuse an applicable approved sample. When parallel work is authorized, all contributors should use the same rules and sample.
 
-## 3. Execution and proportionate verification
+## 3. Preserve and restructure existing plans
+
+Apply this section when the user asks to condense or reorganize existing content, or turn an agreed proposal into a plan, architecture, or workflow. A clearly specified local wording edit does not trigger the entire review. Existing authorization remains valid; do not add approval gates.
+
+**Identify what must be preserved before arranging the new structure, then check it before refining the wording.**
+
+1. **Establish the current baseline and the level being changed.** Read the current authoritative proposal and recent additions affecting this revision. Distinguish goals and scope, deliverable requirements, functional responsibilities, specific methods, and implementation details. When the user changes one level, other confirmed content remains valid; “simplify” or “modularize” does not automatically mean removing functionality. Identify confirmed requirements, suggestions, historical implementations, and open choices separately. Give priority to the user's latest requirements and correct erroneous or conflicting older content based on evidence rather than freezing every old statement permanently.
+2. **Extract the functions and relationships to preserve.** Before restructuring, internally identify expected outputs, key behaviors supporting them, necessary inputs and conditions, and how feedback changes subsequent action. Preserve concrete approaches and their connections rather than retaining only names and goals. Extract only what makes the current design work; do not copy the entire history or prematurely elaborate parameters and interfaces. Clarify important decisions genuinely missing from the material, without asking the user to repeat existing information.
+3. **Map responsibilities before drafting.** Assign each requirement to a responsible place in the new structure. For modules, explain who processes what, what they receive and produce, and who uses the result to continue acting. For other deliverables, identify where the requirement appears in the text or output. Details may remain in linked original sections, but approaches implementing core goals, inter-module dependencies, and critical feedback must be visible in the overall design. Fill unassigned requirements first; seek confirmation only when an approved scope or key decision must change. A brief internal checklist is sufficient; do not default to creating audit documents or asking for item-by-item approval.
+4. **Check in both directions once before delivery.** Trace confirmed requirements into the draft to ensure key behaviors, conditions, and relationships remain assigned. Trace the draft back to its basis to ensure it does not add preparatory deliverables for the user, mandatory steps, or broader commitments. Walk through the main task from input to delivery. If feedback or adjustment is involved, also follow a path that changes the plan, checking that someone receives the result and turns it into subsequent action. Complete module names, diagram connections, and working file links cannot substitute for this check.
+5. **Check related omissions when one is found.** When the user identifies a lost function or feedback path, first determine what category of information was omitted during restructuring, then perform one bounded review of the affected level rather than merely adding a sentence. Distinguish genuinely lost content, details retained but weakened in the overview, unclear responsibilities or flows, and originally undecided matters; do not redesign them all as new features. Repair within the authorization and preserve genuinely open choices. Stop once key requirements are mapped, main paths are coherent, and scope is respected; do not repeat full checks without new changes.
+
+## 4. Execution and proportionate verification
 
 Reuse applicable existing work. Fill actual gaps or correct specifically outdated or erroneous parts instead of restarting searches, downloads, or extraction. Do not silently expand scope, deliverables, or methodological complexity.
 
@@ -45,7 +57,7 @@ Reuse applicable existing work. Fill actual gaps or correct specifically outdate
 
 Checks necessary to judge feasibility, prevent irreversible errors, or meet explicitly required safety conditions must still precede the relevant action. They do not justify comprehensive verification of every attempt. Approval of a sample's layout and depth does not establish its factual accuracy. Clearly marked provisional samples may support discussion of presentation, but verify their critical basis before adopting conclusions or using them to generate further substantive work.
 
-## 4. Create and revise deliverables from the reader's perspective
+## 5. Create and revise deliverables from the reader's perspective
 
 **Select content, then organize its logic.** Based on the reader's background and purpose, decide what each unit should help them understand, judge, or do. Organize in the order the reader needs, not the order of exploration or conversation. What the agent must know to do the work correctly is not necessarily what the reader must know to understand it. Establish each paragraph's role and progression before arranging sentence-level points. Each following sentence should build on an established object or question and add information. Supply missing explanations or move misplaced content; abstract transitions and conjunctions cannot repair a logical jump. Explicitly unpack sentence meanings and relationships only for complex or unclear passages, not for every sentence or as a separate checklist deliverable.
 
@@ -59,7 +71,7 @@ Checks necessary to judge feasibility, prevent irreversible errors, or meet expl
 
 Apply these principles during drafting and revision. Before delivery, briefly read only the content being adopted: does it make sense without the preceding conversation, do sentences and paragraphs connect, and has necessary information been lost or irrelevant corrective commentary retained? Fix the affected parts. Do not create a separate audit process or recheck all source materials for this purpose.
 
-## 5. Saving and completion
+## 6. Saving and completion
 
 For file-based work, identify one current version per deliverable and update it for routine edits. Preserve only intermediate materials affecting decisions, reproducibility, or interpretation, plus necessary snapshots of major changes. Different deliverables may have separate files; do not repeatedly create new folders merely for version management. Remove rejected assets from the active candidate set. Do not force non-file tasks into files.
 

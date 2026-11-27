@@ -1,9 +1,9 @@
 ---
 name: task-alignment
-description: Clarify consequential ambiguities and align expected outcomes before substantial work on complex or drifting tasks. For new complex projects, obtain separate confirmation of task understanding, the overall plan and final outcomes, then the next-step plan and stage outcomes before execution. Continue within approved stages with selective verification and understandable deliverables. Do not add planning gates to straightforward questions or already-approved edits.
+description: Align complex tasks and expected outcomes, preserve confirmed requirements when restructuring existing plans or designs, and execute approved stages with proportionate checks. For new complex projects, separately confirm task understanding, the overall plan and final outcomes, then the next-stage plan and outcomes. Continue existing authorized work without repeating approvals; do not add planning gates to straightforward questions or already-approved edits.
 ---
 
-# 需求对齐与分层执行计划
+# 需求对齐、方案继承与分层执行
 
 在大量工作前确认方向，在已批准范围内持续推进，并控制验证与阅读成本。适用于不同领域，不替代领域方法。用户点名时应读取并遵循，不能只回答“已安装”。不为应用本 skill 另建审批文档或对每个操作请求确认。
 
@@ -32,7 +32,19 @@ description: Clarify consequential ambiguities and align expected outcomes befor
 
 两种计划按上一节分别确认，都必须说明预期结果，不能只有动作列表；不强制填表。若表达深度或批量规则未定，将代表性样例安排为获批阶段的产出，用一次样例审阅确认内容、结构和可理解程度后批量展开。样例审阅不替代启动确认；已有适用样例直接复用。获准并行时，各执行者沿用同一规则与样例。
 
-## 3. 执行与适量验证
+## 3. 已有方案的继承与重组
+
+用户要求压缩、重组已有内容，或将已确认方案转成计划、架构与流程时，使用本节。明确的局部改字不启动整套核对；已有授权继续有效，不另加确认关卡。
+
+**先明确必须继承什么，再安排新结构，核对后才精炼表达。**
+
+1. **确定当前基线与改变层次。** 读取当前有效方案及影响本次修改的最新补充，区分目标与范围、成果要求、功能职责、具体方法和实现细节。用户调整其中一层，其他已确认内容继续有效；“简化”“模块化”不自动意味着削减功能。分别识别已确认要求、建议、历史实现和仍待定的选择。用户最新要求优先，错误或冲突的旧内容按依据修正，不把所有旧表述永久固定。
+2. **提取需要保留的功能和关系。** 重组前，在内部整理预期成果、支撑成果的关键行为、必要输入与条件、反馈如何改变后续行动。保留具体做法及其联系，不能仅留下名称和目标。只提取影响当前设计成立的内容，不复制全部历史或提前展开参数、接口。材料中确实缺少的重要决定才需要澄清，不请用户重述已有内容。
+3. **先对应职责，再写新稿。** 将这些要求分别对应到新结构中的责任位置。对于模块设计，说明谁处理、接收什么、产出什么，以及谁使用结果继续行动；对于其他成果，明确其在正文或交付物中的位置。细节可以留在原章节并链接，但实现核心目标的做法、模块间依赖和关键反馈必须在整体设计中可见。没有归属的要求先补齐，确需改变已批准范围或关键决定时才确认。对应关系可用简短内部清单，不默认新增审计文档或要求用户逐项审批。
+4. **交付前作一次双向核对。** 从已确认要求检查新稿，确认关键行为、条件和关系仍有归属；从新稿回查依据，确认没有额外要求用户提供准备成果、增加强制步骤或扩大承诺。沿主要任务从输入走到交付；若任务包含反馈或调整，再走一条会改变计划的路径，核对结果是否有人接收并转成后续动作。模块名称齐全、图上有连线和文件链接有效，都不能替代这一核对。
+5. **发现遗漏时检查同类问题。** 用户指出丢失功能或反馈时，先定位重组中哪类信息被省略，再对受影响层次作一次有界核对，而非只补该句。区分真正丢失、细稿保留但整体稿弱化、职责或流向不清、原本尚未确定；不要将它们都当成新功能重新设计。按授权修复，保留确实待定的选择。关键要求均有对应、主要路径连贯且没有越界后停止；无新变化不重复全查。
+
+## 4. 执行与适量验证
 
 优先复用适用的现有成果，仅补缺口或处理具体过时、错误的部分，不从头重复搜索、下载和提取。不擅自增加范围、交付物或方法复杂度。
 
@@ -45,7 +57,7 @@ description: Clarify consequential ambiguities and align expected outcomes befor
 
 判断可行性、避免不可逆错误及明确要求的安全检查仍需前置，不能据此扩展为全面验证。用户认可样例的布局和深度不代表认可事实；可用标明暂定内容的样例讨论表达，但正式采用其结论或据此批量推导前仍需关键核验。
 
-## 4. 从读者视角形成与修改成果
+## 5. 从读者视角形成与修改成果
 
 **先选内容，再组织逻辑。** 根据读者背景和当前用途确定每个单元要帮助其理解、判断或完成什么。按读者所需顺序组织，不按探索和对话顺序组织。“执行者为做对必须知道”不等于“读者为读懂必须知道”。先明确各段作用及推进关系，再安排句子的核心内容；后句接住已有对象或问题并增加信息。缺解释就补，位置不当就调整，不能靠抽象过渡或连接词掩盖跳跃。仅对复杂或难懂部分临时拆解句意与关系，不全文逐句标注或另交检查表。
 
@@ -59,7 +71,7 @@ description: Clarify consequential ambiguities and align expected outcomes befor
 
 上述规则融入写作与修改。交付前只对拟采用内容简短通读：脱离对话能否理解，句段是否连贯，是否丢失必要信息或残留无关纠偏。发现问题就修相应部分，不另设审核流程，不因此重查全部材料。
 
-## 5. 保存与完成
+## 6. 保存与完成
 
 有文件产出时，每项交付物明确一个当前版本，日常修改更新原文件；只保存影响判断、复现或解释的关键中间材料与必要的重大变更快照。不同交付物可有各自文件，不为版本管理反复建目录；被否决的素材退出当前候选，非文件任务不强行落盘。
 
