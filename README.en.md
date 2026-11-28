@@ -18,19 +18,19 @@ After installation, use them in your next message. Choose either the English or 
 
 ## Which skill should I use?
 
-| Skill | When to use it |
+| Skill | What it helps you do |
 | --- | --- |
-| [task-alignment](en/task-alignment/SKILL.md) | Align goals, deliverables, and execution plans when a task is complex, ambiguous, or drifting. |
-| [reader-first-writing](en/reader-first-writing/SKILL.md) | Organize answers and articles around reader questions when writing is confusing, repetitive, or heavy on jargon. |
-| [paper-reading](en/paper-reading/SKILL.md) | Close-read papers or compare studies, explaining the authors' arguments, methods, and experimental evidence. The English edition translates non-English passages into English when needed. |
-| [innovation-discovery](en/innovation-discovery/SKILL.md) | Develop product, research, or proposal ideas from audience needs, converging on valuable outputs, core selling points, and validation. |
+| [task-alignment](en/task-alignment/SKILL.md) | Have Codex confirm what you want and what it should produce before starting, and keep agreed requirements when revising a plan. |
+| [reader-first-writing](en/reader-first-writing/SKILL.md) | Make answers and articles clear and direct, cut empty wording, and explain unfamiliar terms. |
+| [paper-reading](en/paper-reading/SKILL.md) | Understand what a paper investigates, how its methods work, and what its experiments show. Includes English translations of non-English passages when needed. |
+| [innovation-discovery](en/innovation-discovery/SKILL.md) | Find product or research ideas worth pursuing, explain how they differ from existing approaches, and decide how to test them. |
 
 ## Usage examples
 
 After installation, send any of these messages to Codex with your task or materials:
 
 ```text
-Use $task-alignment to help me align this project's goals, expected deliverables, and execution plan first.
+Use $task-alignment to confirm you understand what I need, then agree with me on what to produce and the steps to get there.
 ```
 
 ```text
@@ -38,11 +38,11 @@ Use $reader-first-writing to revise the following text so someone who was not pa
 ```
 
 ```text
-Use $paper-reading to closely review this paper and explain its problem, methods, training process, and experimental evidence.
+Use $paper-reading to help me understand this paper: what problem the authors address, what methods they use, and what their experiments show.
 ```
 
 ```text
-Use $innovation-discovery with these needs and existing outputs to propose a few distinctive core selling points and ways to validate them.
+Use $innovation-discovery to suggest a few new directions worth pursuing based on these needs and existing work. Explain their benefits and how to test them.
 ```
 
 ## Update installed skills

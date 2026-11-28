@@ -2,7 +2,7 @@
 
 ## 一句话安装
 
-复制下面这句话，发送给 Codex，即可请它安装中文版 reader-first-writing：
+把下面这句话发给 Codex，安装中文版 reader-first-writing：
 
 ```text
 请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装 zh-CN/reader-first-writing。
@@ -18,19 +18,19 @@
 
 ## 选哪个 skill？
 
-| Skill | 适合什么时候用 |
+| Skill | 能帮你做什么 |
 | --- | --- |
-| [task-alignment](zh-CN/task-alignment/SKILL.md) | 任务复杂、要求模糊或合作跑偏时，先对齐目标、成果和执行计划。 |
-| [reader-first-writing](zh-CN/reader-first-writing/SKILL.md) | 回答或文章绕、难懂、术语多时，按读者的问题组织表达。 |
-| [paper-reading](zh-CN/paper-reading/SKILL.md) | 精读论文或比较多篇文献，讲清作者论证、方法和实验依据；中文版含所需的中文翻译。 |
-| [innovation-discovery](zh-CN/innovation-discovery/SKILL.md) | 构思产品、研究或 proposal，从受众需求出发收敛有价值的成果、核心卖点和验证方式。 |
+| [task-alignment](zh-CN/task-alignment/SKILL.md) | 让 Codex 先确认你想做什么、最后要得到什么，再开始工作；修改方案时保留已经说好的要求。 |
+| [reader-first-writing](zh-CN/reader-first-writing/SKILL.md) | 让回答和文章把话说清楚，少绕弯、少说空话，解释读者不熟悉的术语。 |
+| [paper-reading](zh-CN/paper-reading/SKILL.md) | 帮你读懂论文：研究什么、怎么做、实验说明了什么；需要时附上原文的中文翻译。 |
+| [innovation-discovery](zh-CN/innovation-discovery/SKILL.md) | 帮你想产品或研究方案，找出值得做、与现有方案不同的地方，并说明怎样检验效果。 |
 
 ## 使用示例
 
 安装后，把下面任一句发给 Codex，并附上你的任务或材料：
 
 ```text
-使用 $task-alignment，先帮我对齐这个项目的目标、预期成果和执行计划。
+使用 $task-alignment，先确认你理解了我的需求，再和我商量最后要做出什么、分几步完成。
 ```
 
 ```text
@@ -38,11 +38,11 @@
 ```
 
 ```text
-使用 $paper-reading，精读这篇论文，讲清问题、方法、训练过程和实验依据。
+使用 $paper-reading，帮我读懂这篇论文，讲清作者想解决什么问题、用了什么方法、实验得出了什么结果。
 ```
 
 ```text
-使用 $innovation-discovery，结合这些需求和已有成果，提出少数有区分度的核心卖点及验证方式。
+使用 $innovation-discovery，根据这些需求和已有工作，帮我选出几个值得做的新方向，说明好在哪里、怎样验证。
 ```
 
 ## 更新已安装的 skill
