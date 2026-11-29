@@ -55,6 +55,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-11-29 · Updated reader-first-writing
+
+Consolidated related rules under “Write substantive content before condensing it”: extract concrete answers from the material and check each claim for actual substance. Added checks on who produced the work and its completion status, so received materials or assigned tasks are not reported as completed work. Updated both language editions.
+
 ### 2026-11-27 · Updated task-alignment
 
 Added guidance for preserving and restructuring existing plans: extract confirmed functions and relationships, map them to responsibilities in the new structure, and check both directions before delivery to retain key behaviors, dependencies, and feedback. Preserve existing authorization without item-by-item approvals. Updated both editions, descriptions, and invocation prompts.
