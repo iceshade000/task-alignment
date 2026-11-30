@@ -55,6 +55,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-11-29 · Updated reader-first-writing: shorter main guidance with purpose-specific references
+
+Reorganized the main skill into establishing the deliverable, obtaining content, and organizing before condensing, merging repeated reminders. Added “Source-grounded writing” and “Summaries and plans” for source checks, output attribution, and realistic stage planning, read only when relevant. Updated the main skill and references in both languages.
+
 ### 2026-11-29 · Updated reader-first-writing
 
 Consolidated related rules under “Write substantive content before condensing it”: extract concrete answers from the material and check each claim for actual substance. Added checks on who produced the work and its completion status, so received materials or assigned tasks are not reported as completed work. Updated both language editions.
