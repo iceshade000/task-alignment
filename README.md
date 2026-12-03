@@ -8,10 +8,10 @@
 请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装 zh-CN/reader-first-writing。
 ```
 
-想一次装齐四个？复制这句话：
+想一次装齐五个？复制这句话：
 
 ```text
-请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装以下四个中文版 skill：zh-CN/task-alignment、zh-CN/reader-first-writing、zh-CN/paper-reading、zh-CN/innovation-discovery。已安装的先跳过。
+请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装以下五个中文版 skill：zh-CN/task-alignment、zh-CN/reader-first-writing、zh-CN/paper-reading、zh-CN/innovation-discovery、zh-CN/manuscript-review。已安装的先跳过。
 ```
 
 安装完成后，在下一条消息中使用。中英文版选一种安装即可；英文版安装方式见 [English README](README.en.md)。
@@ -24,6 +24,7 @@
 | [reader-first-writing](zh-CN/reader-first-writing/SKILL.md) | 让回答和文章把话说清楚，少绕弯、少说空话，解释读者不熟悉的术语。 |
 | [paper-reading](zh-CN/paper-reading/SKILL.md) | 帮你读懂论文：研究什么、怎么做、实验说明了什么；需要时附上原文的中文翻译。 |
 | [innovation-discovery](zh-CN/innovation-discovery/SKILL.md) | 帮你想产品或研究方案，找出值得做、与现有方案不同的地方，并说明怎样检验效果。 |
+| [manuscript-review](zh-CN/manuscript-review/SKILL.md) | 帮你审稿：判断论文的长处和问题，依据原文写审稿意见，并检查作者修回后是否解决了问题。 |
 
 ## 使用示例
 
@@ -45,6 +46,10 @@
 使用 $innovation-discovery，根据这些需求和已有工作，帮我选出几个值得做的新方向，说明好在哪里、怎样验证。
 ```
 
+```text
+使用 $manuscript-review，帮我审阅这篇论文，说明主要贡献、问题及依据，并写出作者需要回应的意见。
+```
+
 ## 更新已安装的 skill
 
 需要更新时，把这句话发给 Codex：
@@ -54,6 +59,10 @@
 ```
 
 ## 版本更新记录
+
+### 2026-12-02 · 新增 manuscript-review，更新 reader-first-writing
+
+新增审稿 skill：先判断论文的长处和问题，再按用途撰写意见，最后检查哪些内容应该保留；附来源说明和案例。原稿中的阅读背景与 Word 字体偏好也予以保留，使用者可按需调整。reader-first-writing 补充章节分工、段落主旨及全文去重规则。中英文版本同步发布，安装指令已包含全部五个 skill。
 
 ### 2026-11-29 · 更新 reader-first-writing：精简主文，按用途读取指引
 

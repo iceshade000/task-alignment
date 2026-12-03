@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文理解与同行评审"
+  short_description: "先给平衡明确的整体评价，再以原文证据解释主要问题与修改要求"
+  default_prompt: "使用 $manuscript-review 理解并评价这篇论文，先说明做得合格的方面和主要问题，再形成有依据的审稿意见。"

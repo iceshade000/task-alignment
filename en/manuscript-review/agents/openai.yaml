@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manuscript Understanding and Peer Review"
+  short_description: "Assess manuscripts and write evidence-based review comments"
+  default_prompt: "Use $manuscript-review to understand and evaluate this manuscript, first explaining adequate aspects and major concerns, then drafting evidence-based review comments."

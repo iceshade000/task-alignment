@@ -8,10 +8,10 @@ Copy this message into Codex to ask it to install the English edition of reader-
 Use $skill-installer to install en/reader-first-writing from the GitHub repository iceshade000/task-alignment.
 ```
 
-Want all four? Copy this message:
+Want all five? Copy this message:
 
 ```text
-Use $skill-installer to install these four English skills from the GitHub repository iceshade000/task-alignment: en/task-alignment, en/reader-first-writing, en/paper-reading, and en/innovation-discovery. Skip any that are already installed.
+Use $skill-installer to install these five English skills from the GitHub repository iceshade000/task-alignment: en/task-alignment, en/reader-first-writing, en/paper-reading, en/innovation-discovery, and en/manuscript-review. Skip any that are already installed.
 ```
 
 After installation, use them in your next message. Choose either the English or Chinese edition of each skill; see the [Chinese README](README.md) for Chinese installation instructions.
@@ -24,6 +24,7 @@ After installation, use them in your next message. Choose either the English or 
 | [reader-first-writing](en/reader-first-writing/SKILL.md) | Make answers and articles clear and direct, cut empty wording, and explain unfamiliar terms. |
 | [paper-reading](en/paper-reading/SKILL.md) | Understand what a paper investigates, how its methods work, and what its experiments show. Includes English translations of non-English passages when needed. |
 | [innovation-discovery](en/innovation-discovery/SKILL.md) | Find product or research ideas worth pursuing, explain how they differ from existing approaches, and decide how to test them. |
+| [manuscript-review](en/manuscript-review/SKILL.md) | Assess a manuscript's strengths and problems, write comments grounded in the paper, and check whether revisions address the concerns. |
 
 ## Usage examples
 
@@ -45,6 +46,10 @@ Use $paper-reading to help me understand this paper: what problem the authors ad
 Use $innovation-discovery to suggest a few new directions worth pursuing based on these needs and existing work. Explain their benefits and how to test them.
 ```
 
+```text
+Use $manuscript-review to assess this manuscript, explain its main contributions and concerns with evidence, and draft comments for the authors to address.
+```
+
 ## Update installed skills
 
 When you want an update, send this message to Codex:
@@ -54,6 +59,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 ```
 
 ## Update history
+
+### 2026-12-02 · Added manuscript-review and updated reader-first-writing
+
+Added a peer-review skill: assess strengths and concerns, draft for the intended audience, then independently check content selection. Includes source notes and examples. Reading-background and Word-font preferences from the original are retained and can be adapted by users. Updated reader-first-writing with distinct section roles, paragraph focus, and document-wide deduplication. Published both language editions and added the new skill to the all-five installation prompt.
 
 ### 2026-11-29 · Updated reader-first-writing: shorter main guidance with purpose-specific references
 
