@@ -13,7 +13,17 @@ For a complete review, read the manuscript, supplementary material, figures, tab
 
 Describe contributions with key qualifications such as disease or population, research objective, design, and validation scope. Explain what prior research achieved, what this study adds, and its value. Distinguish methodological innovation from additional evidence, and identify author claims separately from your research-based assessment. Keep novelty judgments proportionate to the search scope. Consult original literature for methodological disputes or related work when needed; this skill is not scholarly evidence.
 
-For each comment being considered, internally specify **source fact—basis for judgment—impact—minimum revision required**, then check whether the authors have already answered it or whether a reasonable explanation consistent with the text exists. Check the main text, supplements, figures, and tables before calling something unreported. Distinguish confirmed defects, reporting omissions, claims exceeding evidence, and questions needing clarification. For reporting omissions, identify what is missing and which evaluation or recalculation it prevents. Unreported does not mean not performed; a question does not establish bias or misconduct.
+For each comment being considered, internally specify **source fact—basis for judgment—impact—minimum revision required**. Check the main text, supplements, figures, and tables and consider reasonable explanations consistent with them, then choose a response according to the evidence:
+
+| Judgment type | How to form the comment |
+| --- | --- |
+| Confirmed defect | Explain how the procedure affects core comparisons, estimates, or conclusions, and request necessary corrections proportionate to that impact. |
+| Reporting omission | Identify what is missing and which evaluation or recalculation becomes possible once it is supplied. |
+| Claim exceeding evidence | State the scope actually supported and request a narrower claim or the evidence necessary to support the broader one. |
+| Question needing clarification | Identify the passage raising the question and possible explanations, request clarification, and revise the judgment based on the response. |
+| Adequately answered or sound aspect | Update the internal assessment; retain strengths relevant to the overall judgment and remove resolved suspicions from the concern list. |
+
+Unreported does not mean not performed; a question does not establish bias or misconduct.
 
 For conflicting numbers, first check population, endpoint, time point, units, coding, adjustment set, and modeling stage. Assess significance, effect size, intervals, and comparison methods together. Changes between univariable and multivariable analyses or before and after selection do not automatically indicate errors. Reporting guidelines assess completeness, not validity or scores directly; do not apply statistical thresholds without considering the specific study.
 
@@ -45,7 +55,7 @@ Judge in this order, without producing a checklist for every paragraph:
 2. **What would be lost by deleting it?** Delete it if no understanding, key evidence, necessary qualification, or action requirement would be lost; merge repetitions at the same level of detail. Overviews and detailed discussions may repeat at different levels. Do not remove counterexamples or boundaries affecting conclusions merely to shorten the text.
 3. **Does the evidence actually support the adjacent judgment?** Check how numbers relate to the following conclusion and remove irrelevant branches. Add necessary reasoning when missing. A fact being correct does not establish that it belongs in that paragraph.
 
-Once content selection is settled, polish retained paragraphs, checking whether terms correspond to concrete procedures and whether references or reasoning jump. Do not mechanically delete sentences containing words such as “cannot” or “insufficient.” Preserve evidential limits on actual author claims, specific effects of missing information, and necessary conceptual distinctions. Do not automatically add defenses merely because an existing analysis might be used as a counterargument.
+Once content selection is settled, polish retained paragraphs: connect abstract terms to this study's actual procedures and supply missing referents and reasoning. For a limitation or conceptual distinction, check whether it changes the assessment of an actual author claim, the effect of missing information, or the requested revision. Retain it and explain the connection when it does; keep responses to imagined objections in internal records. Select by paragraph function and preserve negative statements needed for scientific criticism.
 
 ## 4. Final checks and revision scope
 

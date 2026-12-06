@@ -60,6 +60,15 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-12-05 · Improved the other four skills with concrete working methods
+
+- reader-first-writing: clarified content selection, first-use terminology explanations, and treatment of necessary limitations.
+- paper-reading: added organization and repair methods, with slide ordering based on prerequisites.
+- innovation-discovery: added candidate generation from gaps and ways to narrow claims using evidence and implementation conditions.
+- manuscript-review: mapped defects, reporting omissions, insufficient evidence, and open questions to appropriate review requests.
+
+Updated both editions while preserving factual, confidentiality, authorization, and scope boundaries.
+
 ### 2026-12-05 · Improved task-alignment: select an execution route by task state
 
 Added opening routes for direct questions, local edits, approved stages, and new complex projects, clarifying when to act and when to confirm. Consolidated authorization reminders and made verification actionable: identify the uncertainty, select a check, then proceed or revise based on its result. Preserved staged confirmations and plan-continuity requirements in both editions.

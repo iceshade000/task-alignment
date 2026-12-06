@@ -5,7 +5,7 @@ description: Organize drafting, explanation, rewriting, and review around the re
 
 # Organize Writing Around the Reader
 
-Establish the deliverable first, then prepare, organize, and condense the content. Scale checks to task complexity. Handle local rewrites with complete facts directly, without creating checklists, rereading material, or adding approval steps. Internal preparation need not be shown, and should not produce documents the user did not request.
+Establish the deliverable first, then prepare, organize, and condense the content. For a local rewrite with complete facts, revise the relevant passages directly and check that their meaning is preserved. For a long draft or structural rewrite, work through content selection, organization, and condensation below. Internal preparation serves the requested output; scale checks to the task and actual uncertainties.
 
 ## 1. Establish the deliverable
 
@@ -18,7 +18,7 @@ Read specialized guidance according to the deliverable, not all by default:
 
 ## 2. Obtain the content first
 
-Prepare the actual answer or expressive intent before applying a format. Extract established conclusions and plans directly; do not downgrade them to “needs analysis” or “clarify the direction.” Consult the material when evidence is missing rather than filling gaps with boilerplate or inventions. Choose relevant checks by purpose; do not turn this table into mandatory sections in the text:
+First state the question to answer or the intended expressive effect in one sentence. Select conclusions, approaches, and necessary evidence from existing material that directly serve it. State established content directly. Investigate genuine gaps that affect the answer and retain unresolved unknowns. Then use the relationships below to determine content and order for the relevant purpose:
 
 | Purpose | Relationships to clarify before writing |
 | --- | --- |
@@ -29,7 +29,9 @@ Prepare the actual answer or expressive intent before applying a format. Extract
 | Tutorial or operation | Starting point, prerequisites, inputs, actions, and expected outputs. Distinguish required, optional, parallel, and branching steps; do not confuse requesting access, approval, and actual success. |
 | Narrative or creative writing | Intended reading experience, tone, and viewpoint. Maintain character motivation, time, and causality; arrange pacing and revelations while preserving suspense, rhetorical repetition, and deliberate omissions. |
 
-Before organizing, select information according to what readers most need to understand or judge now, then consider the cost of explaining it. Do not allocate space according to how much material is available. Numbers and terms do not automatically deserve inclusion; do not keep adding background to retain irrelevant details. State the actual benefit readers care about and its basis rather than merely listing output names. Explain terms enough for readers to understand their meaning and role, not just expanded abbreviations; use consistent names for the same concept.
+Classify material by its role: put direct answers in the body, supply prerequisites beside the answer they explain, place optional detail in supplementary material when useful, and omit the rest. Allocate space according to its value to the current reader. When explaining benefits, state whose work or results change, how they change, and the supporting evidence.
+
+At first mention of an unfamiliar term or abbreviation, use familiar words to explain what it is and what it does here, then connect that explanation to the formal name. For unclear abstract phrases, restore the actual subject, action, and necessary conditions. Use established names consistently. For example, replace “optimize collaboration mechanisms” with source-supported details of who passes what to whom, how the recipient uses it, and what should improve. Retain gaps honestly when the material does not supply those details.
 
 ## 3. Organize before condensing
 
@@ -37,7 +39,7 @@ Answer the central question early, supplying the minimum necessary premises firs
 
 Explanations and arguments usually proceed from overview to detail: give the overall judgment or arrangement, then explain the parts. Center each paragraph on one point worth understanding, usually stating it first and using subsequent sentences to supply necessary premises, explanations, evidence, or conditions. Each sentence should have a clear main role supporting that point. When moving to the next point, explain the actual connection without adding empty transitions. Tables can support comparisons and numbered lists can support steps; do not fragment continuous reasoning. This structure does not override requested chronological order or apply automatically to Q&A, narrative, or creative work.
 
-State concrete conclusions or approaches directly rather than replacing established answers with what needs analysis or clarification. Use concise, informative topic or conclusion headings so readers can locate content quickly. In formal documents, avoid turning a directly nameable topic into a long question. Choose headings for tutorials, Q&A, and creative work according to genre, rather than using internal writing instructions. Headings and tables must also retain key subjects, conditions, and relationships. The status of known objects may be stated briefly; do not impose banned-word lists. State facts and relationships directly instead of repeatedly defending against imagined misunderstandings.
+State concrete conclusions or approaches directly rather than replacing established answers with what needs analysis or clarification. Use concise, informative topic or conclusion headings so readers can locate content quickly. In formal documents, avoid turning a directly nameable topic into a long question. Choose headings for tutorials, Q&A, and creative work according to genre, rather than using internal writing instructions. Headings and tables must also retain key subjects, conditions, and relationships. The status of known objects may be stated briefly; do not impose banned-word lists. Develop each paragraph around the reader's current question. Explain a distinction or limitation locally when it changes understanding, judgment, or action; keep resolved suspicions and self-checking notes internal.
 
 When condensing, address repetition across the whole document before shortening sentences. Check whether the overview, body, and summary repeat the same material at the same level of detail. The overview explains overall relationships, while the body develops specifics; retain a summary only when it helps synthesis or judgment. Delete sentences that provide neither necessary explanation nor connection, and supply premises and relationships needed for understanding. Do not achieve short sentences by deleting key content or replace boilerplate with longer boilerplate. Details may go in supplementary material, but the core argument must remain understandable in the main text. Local rewrites must preserve scope, certainty, and commitments, without changing the topic or expanding the task under the guise of polishing.
 

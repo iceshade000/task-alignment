@@ -63,7 +63,9 @@ Support causes with observations or sources; retain unverified explanations as h
 
 ## 5. Converge from complete needs to a few coherent core capabilities
 
-Generate and compare substantively different candidates, then actively recommend. Converge on a few core selling points according to the request and task complexity, sufficient to express the necessary value rather than filling a quota.
+Generate candidates from important identified gaps. For the same obstacle, consider changes to input conditions, processing methods, output form, or the use process, selecting directions relevant to the task. First explain what each candidate changes and what previously missing result this enables for whom, then identify supporting evidence or the hypothesis to test. Use strong existing alternatives as the comparison baseline.
+
+Judge candidate differences by the actual behaviors and observable outcomes they change. Compare differently named implementations with the same effect within one candidate; retain separate candidates for distinct benefits. Then apply the criteria below, recommend a few core capabilities sufficient to cover the key value, and explain the reasons determining selection.
 
 For each candidate, assess:
 
@@ -90,7 +92,7 @@ Validate outcomes and process quality using domain-accepted criteria proportiona
 
 First revisit the specific evaluation procedures in work already reviewed. Identify evaluation targets, task units, reference evidence, decision criteria, controls, and metrics, then explain what can be reused directly and what requires adaptation. Do not merely cite paper titles and append generic checks, or describe newly proposed evaluations as established practice. Internal priorities or confidence estimates are part of method design; attribution can use mechanism replacement or ablation with the same external outcomes.
 
-As claims begin to converge, compare output design and validation plans in both directions: what observable result corresponds to each value claim, what comparison supports it, and what should change when evidence is insufficient? If executable criteria cannot be established, clarify or narrow the output scope, applicability, and commitments rather than adding metrics to conceal design problems. During open exploration, do not prematurely constrain needs by evaluation costs.
+As claims converge, select an observable outcome, a strong alternative, and evaluation conditions that can distinguish them for each value claim. Check that the design actually produces that outcome. If criteria are not executable, locate what is missing: output definition, reference, data, or implementation conditions. Make vague outputs concrete, retain claims with missing evidence as hypotheses, and narrow applicability or commitments when dependencies are difficult to meet. Preserve valuable needs during open exploration, then use validation conditions to make tradeoffs during convergence.
 
 Distinguish actual effects, correct execution, evidential support, and independent checkability according to the claim. Complete records or consistent repeated runs alone cannot establish methodological correctness; checks of processes and results should correspond. If evaluation uses custom rules or automated judges, explain independent references and their reliability. Establish the required tasks and criteria before deciding whether to build new data or a public benchmark.
 

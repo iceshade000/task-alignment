@@ -44,7 +44,7 @@ A natural sequence can be adapted from: paper identity → principal authors →
 - Reconstruct the introduction's relationships among needs, significance, existing capabilities, specific gaps, and the paper's response. Do not invent background from general knowledge or open with a slogan about the method's contributions in place of defining the problem.
 - Explain data, event or sample organization, input representations, construction or training, readout, and use in dependency order. Do not introduce an output's metrics before the audience knows what the output is.
 - Keep each experimental branch's question, setup, results, and interpretation together. Define baselines before showing their scores. Prediction ablations and attribution usually follow prediction results before moving to retrieval or another task; actual argument relationships determine the order.
-- Do not conceal jumps with “Next...” transitions. Swap, merge, or remove slides until the understanding established on one supports the next. Move an unexplained slide out of the main presentation or delete it.
+- Check dependencies between neighboring slides. Move definitions earlier or add a minimal explanation when the next slide needs an unfamiliar concept. Bring an experiment's setup and results together when separated. Merge slides answering the same question with repeated evidence. Move material outside the main argument into the appendix when useful for discussion, and delete slides with no useful role. Once the order works, use brief transitions to state actual connections.
 
 ## 4. Present takeaways and evidence, with prerequisites for reading figures
 
