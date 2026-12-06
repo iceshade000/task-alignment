@@ -60,6 +60,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-12-05 · Improved task-alignment: select an execution route by task state
+
+Added opening routes for direct questions, local edits, approved stages, and new complex projects, clarifying when to act and when to confirm. Consolidated authorization reminders and made verification actionable: identify the uncertainty, select a check, then proceed or revise based on its result. Preserved staged confirmations and plan-continuity requirements in both editions.
+
 ### 2026-12-05 · Updated paper-reading: a dedicated paper presentation workflow
 
 Added a workflow from original sources and figures to a complete presentation: establish argument order, explain figure terminology, baselines, and metrics, then check fidelity, figure explanations, and continuity. Slides and HTML retain separate structures suited to their uses. Updated both language editions, invocation prompts, and supporting check cases.

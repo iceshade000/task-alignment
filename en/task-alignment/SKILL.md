@@ -5,7 +5,19 @@ description: Align complex tasks and expected outcomes, preserve confirmed requi
 
 # Task Alignment, Plan Continuity, and Staged Execution
 
-Confirm direction before substantial work, continue within the approved scope, and control verification effort and reading burden. This skill applies across domains; it does not replace domain-specific methods. When the user names it, read and follow it rather than merely reporting that it is installed. Do not create approval documents or request confirmation for every operation just to apply this skill.
+Confirm direction before substantial work, continue within the approved scope, and control verification effort and reading burden. When the user names this skill, read it and apply the relevant methods to the current task. Use appropriate domain methods for domain-specific questions. Handle alignment and feedback directly in the current conversation.
+
+## Choose the route for the current task
+
+Determine the current state from existing conversation and materials, then select one route. If authorization is unclear, clarify only what affects the next action.
+
+| Current state | How to proceed | When to seek confirmation |
+| --- | --- | --- |
+| Direct question or clearly specified local edit | Answer or complete the edit, check related content, and deliver. | When an ambiguity would materially change the answer or edit scope. |
+| Existing project with the current stage approved | Recover confirmed objectives, deliverable requirements, and current progress. Reuse existing materials and complete the stage. | Before an unapproved stage, or when objectives, scope, important rules, deliverables, or material costs exceed the agreement. |
+| New complex or ambiguous project | Follow Section 1 to confirm task understanding, the overall plan, and the next-step plan before execution. | Wait at each confirmation point; honor explicit requests to combine or skip one. |
+
+When restructuring a plan, use Section 3 to preserve functions and relationships. During execution, use Section 4 to verify results before adopting them. Use Sections 5 and 6 to organize and save deliverables. Apply only the parts needed for the current task.
 
 ## 1. Confirmation sequence and authorization boundaries
 
@@ -18,7 +30,7 @@ For a new complex or ambiguous project, follow this sequence. Do not combine its
 
 Confirmation applies only to the material presented and the question being answered. Answers about language, length, or responsibility, such as “you handle it,” do not confirm the complete requirements or an unseen plan. “Yes” or “continue” is sufficient when it clearly responds to the current plan; no special wording is required. Silence is not confirmation. General task requests such as “get started” or “help me finish this” do not waive alignment.
 
-Honor explicit requests to combine or skip a confirmation point, and reuse applicable prior confirmations. Direct questions and clearly specified small edits do not require this startup sequence. Resume an existing project from its confirmed state without asking for known information again. Seek renewed confirmation only when objectives, scope, important rules, deliverables, or material costs exceed the agreement. Pause only work dependent on the new decision; do not ask again for each operation or small batch within an approved stage.
+Prior confirmations remain valid under the route table above. When a change requires a new decision, explain the change, its consequences, and the recommended choice. Pause only the dependent work and continue other authorized work.
 
 ## 2. What clarification and plans should contain
 
@@ -52,7 +64,7 @@ Reuse applicable existing work. Fill actual gaps or correct specifically outdate
 
 - During trials, perform only the minimum checks needed to judge feasibility. Provisional content may appear in drafts but must not masquerade as fact. Do not retrospectively verify discarded attempts; information still affecting later decisions is not discarded.
 - Progress means obtaining candidates, approaches, samples, or other results required by the plan—not increasing tool calls or file counts. Before formal use or downstream reliance, check the parts whose failure would change a decision or invalidate the result. Do not defer checking relied-upon premises until the project ends.
-- Reuse applicable evidence and prior checks, and choose the smallest check sufficient to resolve the specific uncertainty. Stop when it passes. Do not repeat checks without a new change, new evidence, or a concrete contradiction. If it fails, correct the result, limit its use, or discard it. Do not mechanically retry when no new information is being obtained.
+- First identify which uncertainty affects adoption, then reuse existing evidence or choose the smallest check that resolves it. After a pass, continue downstream work. After a failure, use its cause to correct the result, limit its use, or discard it. Recheck only after a relevant change, new evidence, or concrete contradiction; a retry should provide new grounds for a decision.
 - State limitations honestly when something cannot be verified; do not claim it has passed. If necessary verification materially exceeds the agreed cost or scope, apply the authorization boundaries above without blocking unrelated work.
 
 Checks necessary to judge feasibility, prevent irreversible errors, or meet explicitly required safety conditions must still precede the relevant action. They do not justify comprehensive verification of every attempt. Approval of a sample's layout and depth does not establish its factual accuracy. Clearly marked provisional samples may support discussion of presentation, but verify their critical basis before adopting conclusions or using them to generate further substantive work.
