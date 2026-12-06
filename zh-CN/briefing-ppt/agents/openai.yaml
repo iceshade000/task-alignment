@@ -1,0 +1,4 @@
+interface:
+  display_name: "汇报 PPT"
+  short_description: "围绕听众判断组织材料、论证与图表，制作和审阅可直接讲述的汇报 PPT"
+  default_prompt: "请用 $briefing-ppt 根据现有材料制作或审阅汇报 PPT，先理顺听众需要理解的内容，再组织逐页结论和证据。"

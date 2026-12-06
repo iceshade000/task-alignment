@@ -8,10 +8,10 @@ Copy this message into Codex to ask it to install the English edition of reader-
 Use $skill-installer to install en/reader-first-writing from the GitHub repository iceshade000/task-alignment.
 ```
 
-Want all five? Copy this message:
+Want all six? Copy this message:
 
 ```text
-Use $skill-installer to install these five English skills from the GitHub repository iceshade000/task-alignment: en/task-alignment, en/reader-first-writing, en/paper-reading, en/innovation-discovery, and en/manuscript-review. Skip any that are already installed.
+Use $skill-installer to install these six English skills from the GitHub repository iceshade000/task-alignment: en/task-alignment, en/reader-first-writing, en/paper-reading, en/innovation-discovery, en/manuscript-review, and en/briefing-ppt. Skip any that are already installed.
 ```
 
 After installation, use them in your next message. Choose either the English or Chinese edition of each skill; see the [Chinese README](README.md) for Chinese installation instructions.
@@ -25,6 +25,7 @@ After installation, use them in your next message. Choose either the English or 
 | [paper-reading](en/paper-reading/SKILL.md) | Understand what a paper investigates, how its methods work, and what its experiments show. Includes English translations of non-English passages when needed. |
 | [innovation-discovery](en/innovation-discovery/SKILL.md) | Find product or research ideas worth pursuing, explain how they differ from existing approaches, and decide how to test them. |
 | [manuscript-review](en/manuscript-review/SKILL.md) | Assess a manuscript's strengths and problems, write comments grounded in the paper, and check whether revisions address the concerns. |
+| [briefing-ppt](en/briefing-ppt/SKILL.md) | Build briefing slides around what the audience needs to understand, with clear conclusions, evidence, and visuals for progress updates, research plans, and proposals. |
 
 ## Usage examples
 
@@ -50,6 +51,10 @@ Use $innovation-discovery to suggest a few new directions worth pursuing based o
 Use $manuscript-review to assess this manuscript, explain its main contributions and concerns with evidence, and draft comments for the authors to address.
 ```
 
+```text
+Use $briefing-ppt to create briefing slides from these materials. Explain the goals, existing results, and next steps so an audience outside the project can follow.
+```
+
 ## Update installed skills
 
 When you want an update, send this message to Codex:
@@ -59,6 +64,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 ```
 
 ## Update history
+
+### 2026-12-06 · Added briefing-ppt for briefing presentations
+
+Added a skill for executive briefings, project updates, research plans, and proposals. It organizes material, slide-by-slide arguments, and visuals around the judgments the audience needs to make, with worked examples of common problems. Published the main skill, invocation metadata, and examples in both languages, and expanded the installation prompt to all six skills. Continue using paper-reading for close reading of a single paper.
 
 ### 2026-12-05 · Improved the other four skills with concrete working methods
 

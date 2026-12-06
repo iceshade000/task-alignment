@@ -8,10 +8,10 @@
 请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装 zh-CN/reader-first-writing。
 ```
 
-想一次装齐五个？复制这句话：
+想一次装齐六个？复制这句话：
 
 ```text
-请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装以下五个中文版 skill：zh-CN/task-alignment、zh-CN/reader-first-writing、zh-CN/paper-reading、zh-CN/innovation-discovery、zh-CN/manuscript-review。已安装的先跳过。
+请使用 $skill-installer，从 GitHub 仓库 iceshade000/task-alignment 安装以下六个中文版 skill：zh-CN/task-alignment、zh-CN/reader-first-writing、zh-CN/paper-reading、zh-CN/innovation-discovery、zh-CN/manuscript-review、zh-CN/briefing-ppt。已安装的先跳过。
 ```
 
 安装完成后，在下一条消息中使用。中英文版选一种安装即可；英文版安装方式见 [English README](README.en.md)。
@@ -25,6 +25,7 @@
 | [paper-reading](zh-CN/paper-reading/SKILL.md) | 帮你读懂论文：研究什么、怎么做、实验说明了什么；需要时附上原文的中文翻译。 |
 | [innovation-discovery](zh-CN/innovation-discovery/SKILL.md) | 帮你想产品或研究方案，找出值得做、与现有方案不同的地方，并说明怎样检验效果。 |
 | [manuscript-review](zh-CN/manuscript-review/SKILL.md) | 帮你审稿：判断论文的长处和问题，依据原文写审稿意见，并检查作者修回后是否解决了问题。 |
+| [briefing-ppt](zh-CN/briefing-ppt/SKILL.md) | 帮你做汇报 PPT：理清听众需要理解什么，组织逐页结论、依据和图表，适合进展汇报、研究规划与方案建议。 |
 
 ## 使用示例
 
@@ -50,6 +51,10 @@
 使用 $manuscript-review，帮我审阅这篇论文，说明主要贡献、问题及依据，并写出作者需要回应的意见。
 ```
 
+```text
+使用 $briefing-ppt，根据这些材料制作汇报 PPT，讲清工作目标、已有结果和下一步安排，让没参与项目的听众也能听懂。
+```
+
 ## 更新已安装的 skill
 
 需要更新时，把这句话发给 Codex：
@@ -59,6 +64,10 @@
 ```
 
 ## 版本更新记录
+
+### 2026-12-06 · 新增 briefing-ppt：汇报 PPT
+
+新增面向领导汇报、项目进展、研究规划和方案建议的 PPT skill，按听众需要形成的判断组织材料、逐页论证和图表，附典型问题与处理示例。中英文主文、调用提示及示例同步发布，一句话安装已包含全部六个 skill。单篇论文精读仍使用 paper-reading。
 
 ### 2026-12-05 · 优化其余四个 skill：将纠错提醒整理成具体做法
 

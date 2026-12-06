@@ -1,0 +1,4 @@
+interface:
+  display_name: "Briefing Presentations"
+  short_description: "Build briefing arguments and visuals around audience judgments"
+  default_prompt: "Use $briefing-ppt to create or review briefing slides from the available material, first establishing what the audience needs to understand, then organizing slide-by-slide conclusions and evidence."
