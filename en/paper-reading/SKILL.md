@@ -1,16 +1,24 @@
 ---
 name: paper-reading
-description: Conduct close readings, literature reviews, and focused comparisons of research papers. Faithfully preserve the authors' arguments and understandable experimental evidence across five parts covering task value, field status and objectives, methodological outputs, training or construction, and evaluation. Use for understanding papers, preparing reading materials, or writing student review instructions, not merely finding paper lists or producing one-sentence summaries.
+description: Conduct close readings, literature reviews, and focused comparisons of research papers. Faithfully explain tasks, methods, and experimental evidence, including paper presentation slides and HTML reading materials. Organize slides around the audience's prerequisites, arguments, and original figures and tables. Use for understanding papers, preparing close-reading materials, or writing student review instructions, not merely finding paper lists or producing one-sentence summaries.
 ---
 
 # Close Reading and Research Review
 
 Help readers who have not read the original understand why the authors study the problem, what they actually do, and how they validate the results. Apply across research fields, following the user's requested scope and existing organizational structure.
 
+## Choose a route by deliverable
+
+- **Slides / advisor presentations:** Before selecting figures, outlining, or building slides, read the [paper presentation workflow](references/ppt-workflow.md). It defines organization and acceptance criteria from source evidence to the final presentation. For PPT/PPTX production, also use the presentations skill available in the environment for generation, rendering, and file validation.
+- **HTML reading materials:** Follow the close-reading and review requirements below and the agreed HTML organization. Do not load the slide workflow or impose slide-by-slide conclusions, oral presentation order, or slide appendix structure. The slide rules do not change agreed HTML interaction and display behavior.
+- **Both deliverables:** Share source evidence and terminology explanations, but organize the presentation and reading experience separately. Do not directly convert each slide to HTML or split a long reading document into slides.
+- For a local question, handle only the relevant scope. Proceed directly when the task and authorization are clear; do not turn internal outlines, figure inventories, or acceptance checks into repeated approval gates.
+
 ## Sources and presentation
 
 - Prioritize the original paper and supplementary material relevant to the current question. Record pages, sections, figures, tables, and versions. Record publication date, journal or conference, author affiliations, and study type separately; distinguish preprints from formal publications.
 - Keep original excerpts, corresponding translations where needed, and relationships within the authors' argument in the source-checking notes. The final reading document may use coherent, faithful paraphrases with key short quotations and precise references; do not require a repeated three-part template in every section. Follow the user's format when parallel originals and translations are requested. Respect quotation limits. Write in English by default: translate non-English passages into English when needed, and do not duplicate English originals as translations unless another language is requested.
+- Select content for fidelity and importance. Translations, paraphrases, and summaries must retain the research subject, core concepts, scope, and degree of certainty. An explanatory rewrite must not pass as a complete title translation, nor may the reviewer's cautious assessment replace the authors' actual claim. Importance depends on what is needed to understand the task, methods, evidence, and limits, not on brevity or visual impact.
 - When only an abstract or part of the paper is available, describe only what was actually read. Record important gaps as unknown rather than supplying details from general knowledge. Attaching the full text does not mean its entirety has been checked.
 - By default, present source facts, the authors' claims, and their reasoning. Add the reviewer's judgments separately when the user requests relevance analysis, recommendations, or evidence assessment. Do not insert implications for our work, relationships between papers, or research-topic suggestions into factual accounts of individual papers.
 - Condense in units of the minimum complete explanation, preserving the subject, action, necessary conditions, examples, and results. Do not compress an argument into inputs and outputs, keywords, or abstract labels. For example, explain which model is held constant, what is removed, and which results are compared in an ablation using the same base model.
@@ -18,6 +26,8 @@ Help readers who have not read the original understand why the authors study the
 - In English materials, explain unfamiliar diseases, methods, metrics, and abbreviations in English at first mention. For dataset and task names, also explain what the data contain and what is predicted or judged; do not infer the task from its name alone. Retain proper names without established English translations and explain their meaning. Supply necessary explanations on separate pages or in independently readable tables, without repeating them in every sentence.
 
 ## Five-part structure
+
+These are content dimensions to cover as the task requires, not a fixed slide order or section count. Organize the explanation by conceptual and evidential dependencies: establish prerequisites before the methods and results that need them. See the dedicated workflow for slide organization.
 
 ### 1. Task definition and value to the field
 
@@ -91,3 +101,5 @@ Check from the perspective of someone who has not read the paper:
 - After edits, are the source document, overview or comparison, and final presentation updated consistently? Do original links, tables, and page navigation work?
 
 When a premise needed for understanding is missing, add concrete information rather than substituting more words or sections for repairing the logic.
+
+When maintaining this skill or validating changes to the slide route, read the [slide behavior check cases](references/ppt-check-cases.md); ordinary close readings need not load them. For new feedback, distinguish missing rules, conflicting rules, and execution failures. Fix the workflow before accumulating synonymous prohibitions.

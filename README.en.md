@@ -60,6 +60,10 @@ Check the en directory in the GitHub repository iceshade000/task-alignment and u
 
 ## Update history
 
+### 2026-12-05 · Updated paper-reading: a dedicated paper presentation workflow
+
+Added a workflow from original sources and figures to a complete presentation: establish argument order, explain figure terminology, baselines, and metrics, then check fidelity, figure explanations, and continuity. Slides and HTML retain separate structures suited to their uses. Updated both language editions, invocation prompts, and supporting check cases.
+
 ### 2026-12-02 · Added manuscript-review and updated reader-first-writing
 
 Added a peer-review skill: assess strengths and concerns, draft for the intended audience, then independently check content selection. Includes source notes and examples. Reading-background and Word-font preferences from the original are retained and can be adapted by users. Updated reader-first-writing with distinct section roles, paragraph focus, and document-wide deduplication. Published both language editions and added the new skill to the all-five installation prompt.
